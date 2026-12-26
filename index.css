@@ -1,0 +1,312 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #087f5b;
+  --green-dark: #066548;
+  --background: #f3f6f8;
+  --text: #172033;
+  --muted: #64748b;
+  --border: #dce4e9;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--background);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px max(20px, calc((100% - 850px) / 2));
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  color: var(--text);
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+.demo-badge {
+  padding: 7px 12px;
+  border-radius: 20px;
+  color: #166534;
+  background: #dcfce7;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  padding: 24px 20px;
+}
+
+.welcome {
+  margin: 14px 0 25px;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.welcome h1 {
+  font-size: clamp(27px, 5vw, 38px);
+  line-height: 1.2;
+  margin: 10px 0;
+}
+
+.welcome > p:last-child,
+.form-card > p,
+.history-heading p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.balance-card {
+  padding: 25px;
+  border-radius: 18px;
+  color: white;
+  background: linear-gradient(135deg, #087f5b, #064e3b);
+  box-shadow: 0 8px 22px #087f5b20;
+}
+
+.balance-card > p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.balance-card h2 {
+  font-size: clamp(28px, 6vw, 36px);
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.balance-card small {
+  opacity: 0.85;
+}
+
+.balance-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.balance-actions button {
+  padding: 12px 17px;
+  border-radius: 9px;
+  font-weight: bold;
+}
+
+.btn-light {
+  border: 0;
+  color: var(--green-dark);
+  background: white;
+}
+
+.btn-outline {
+  color: white;
+  border: 1px solid #ffffffa0;
+  background: transparent;
+}
+
+.form-card,
+.history-card {
+  margin-top: 22px;
+  padding: 23px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: white;
+}
+
+.form-card h2,
+.history-card h2 {
+  margin-top: 0;
+  font-size: 21px;
+}
+
+form label {
+  display: block;
+  margin: 17px 0 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+form input,
+form select {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: white;
+  color: var(--text);
+  font-size: 16px;
+}
+
+form input:focus,
+form select:focus {
+  outline: 2px solid #86efac;
+  border-color: var(--green);
+}
+
+.btn-primary {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  background: var(--green);
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background: var(--green-dark);
+}
+
+.message {
+  padding: 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.message:empty {
+  display: none;
+}
+
+.message.success {
+  padding: 13px;
+  color: #166534;
+  background: #dcfce7;
+  border-radius: 9px;
+}
+
+.message.error {
+  padding: 13px;
+  color: #991b1b;
+  background: #fee2e2;
+  border-radius: 9px;
+}
+
+.history-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.history-heading p {
+  margin-top: -8px;
+  font-size: 14px;
+}
+
+.reset-btn {
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: #475569;
+  background: white;
+  font-size: 12px;
+}
+
+.transaction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.transaction:last-child {
+  border-bottom: none;
+}
+
+.transaction p {
+  margin: 5px 0;
+  overflow-wrap: anywhere;
+}
+
+.transaction small {
+  color: var(--muted);
+}
+
+.transaction .deposit {
+  color: var(--green);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.transaction .sent {
+  color: #b91c1c;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.empty {
+  color: var(--muted);
+  text-align: center;
+  padding: 20px 0;
+}
+
+.notice {
+  margin-top: 22px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #fff7ed;
+  color: #9a3412;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+footer {
+  padding: 25px 15px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 450px) {
+  .container {
+    padding: 18px 14px;
+  }
+
+  .form-card,
+  .history-card,
+  .balance-card {
+    padding: 18px;
+  }
+
+  .transaction {
+    align-items: flex-start;
+  }
+}

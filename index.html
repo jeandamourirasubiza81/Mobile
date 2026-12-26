@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoneyConnect | Money Demo</title>
+  <link rel="stylesheet" href="./index.css">
+  <script src="./index.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">Money<span>Connect</span></a>
+    <span class="demo-badge">DEMO</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">MURAKAZA NEZA</p>
+      <h1>Kohereza amafaranga<br>mu buryo bworoshye.</h1>
+      <p>Gerageza gushyiramo no kohereza amafaranga y'igereranyo.</p>
+    </section>
+
+    <section class="balance-card">
+      <p> amafaranga ari kuri konti ya demo</p>
+      <h2 id="balance">50,000 RWF</h2>
+      <small>Nta mafaranga nyayo arimo.</small>
+
+      <div class="balance-actions">
+        <button id="showDeposit" class="btn-light" type="button">
+          + Shyiramo
+        </button>
+        <button id="showSend" class="btn-outline" type="button">
+          ↑ Ohereza
+        </button>
+      </div>
+    </section>
+
+    <section class="form-card" id="depositSection" hidden>
+      <h2>Shyiramo amafaranga</h2>
+      <p>Ongeraho amafaranga y'igereranyo kuri konti yawe.</p>
+
+      <form id="depositForm">
+        <label for="depositNetwork">Serivisi</label>
+        <select id="depositNetwork">
+          <option value="MTN MoMo">MTN MoMo (demo)</option>
+          <option value="Airtel Money">Airtel Money (demo)</option>
+        </select>
+
+        <label for="depositAmount">Amafaranga (RWF)</label>
+        <input id="depositAmount" type="number"
+          min="1" step="1" placeholder="Urugero: 5000" required>
+
+        <button class="btn-primary" type="submit">
+          Ongeraho kuri demo
+        </button>
+      </form>
+    </section>
+
+    <section class="form-card" id="sendSection" hidden>
+      <h2>Kohereza amafaranga</h2>
+      <p>Uzuza amakuru y'igereranyo y'uwakira.</p>
+
+      <form id="sendForm">
+        <label for="sendNetwork">Serivisi y'uwakira</label>
+        <select id="sendNetwork">
+          <option value="MTN MoMo">MTN MoMo (demo)</option>
+          <option value="Airtel Money">Airtel Money (demo)</option>
+        </select>
+
+        <label for="phone">Nimero y'uwakira</label>
+        <input id="phone" type="tel" placeholder="0780000000"
+          pattern="07[0-9]{8}" maxlength="10" required>
+
+        <label for="sendAmount">Amafaranga (RWF)</label>
+        <input id="sendAmount" type="number" min="1"
+          step="1" placeholder="Urugero: 2000" required>
+
+        <button class="btn-primary" type="submit">
+          Emeza kohereza kwa demo
+        </button>
+      </form>
+    </section>
+
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <section class="history-card">
+      <div class="history-heading">
+        <div>
+          <h2>Amateka y'ibikorwa</h2>
+          <p>Ibikorwa bya demo gusa</p>
+        </div>
+        <button id="resetDemo" class="reset-btn" type="button">
+          Tangira bundi bushya
+        </button>
+      </div>
+
+      <div id="transactions" class="transactions"></div>
+    </section>
+
+    <p class="notice">
+      ⚠️ MoneyConnect ni demo yo kwiga. Ntiyohereza amafaranga
+      nyayo kuri MTN MoMo cyangwa Airtel Money.
+    </p>
+  </main>
+
+  <footer>
+    MoneyConnect © 2026 · Umushinga wo kwiga
+  </footer>
+</body>
+</html>
